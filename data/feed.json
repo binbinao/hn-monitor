@@ -98,40 +98,11 @@
     "comments": 0,
     "author": "werew",
     "date_found": "2026-12-08",
-    "timestamp": 1796687161
-  },
-  {
-    "name": "Tiny electronic device learns like the brain",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-    "hn_url": "https://news.ycombinator.com/item?id=50802253",
-    "source": "HN New",
-    "score": 1,
-    "comments": 0,
-    "author": "gmays",
-    "date_found": "2026-12-08",
-    "timestamp": 1796686752
-  },
-  {
-    "name": "Levent Alpöge claims proof of ABC Conjecture and more",
-    "url": "https://x.com/__alpoge__/status/2130080183470411888",
-    "hn_url": "https://news.ycombinator.com/item?id=50802238",
-    "source": "HN New",
-    "score": 3,
-    "comments": 0,
-    "author": "nb-t",
-    "date_found": "2026-12-08",
-    "timestamp": 1796686675
-  },
-  {
-    "name": "Bitcoin steadies above near-3-year low, but worries over AI risks persist",
-    "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
-    "hn_url": "https://news.ycombinator.com/item?id=50802158",
-    "source": "HN New",
-    "score": 3,
-    "comments": 1,
-    "author": "gwu78",
-    "date_found": "2026-12-08",
-    "timestamp": 1796686126
+    "timestamp": 1796687161,
+    "ai_score": 85,
+    "ai_summary": "文章介绍了如何通过两段文本窃取 HuggingFace Transformers 中的水印密钥。",
+    "ai_category": "OpenSource",
+    "ai_notes": "涉及开源大模型生态中的安全与水印保护技术，对 LLM 安全研究有较高参考价值。"
   },
   {
     "name": "Artificial Eschatology: Rereading 'The Religion of Technology' in the Age of AI",
@@ -142,7 +113,11 @@
     "comments": 0,
     "author": "plastic-enjoyer",
     "date_found": "2026-12-08",
-    "timestamp": 1796685613
+    "timestamp": 1796685613,
+    "ai_score": 50,
+    "ai_summary": "在 AI 时代重新审视《技术的宗教》一书，探讨人工智能与人工终末论的哲学关系。",
+    "ai_category": "Other",
+    "ai_notes": "属于 AI 哲学与宏观社会学讨论，缺乏实质的技术进展或产业动态。"
   },
   {
     "name": "99.84% browser agent accuracy on WebVoyager (highest to date)",
