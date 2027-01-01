@@ -375,17 +375,6 @@
     "ai_notes": "体现了AI Agent在实际工程任务中的辅助能力，具有较强的实践意义。"
   },
   {
-    "name": "Windfall Is a Modern Metal AMD/Nvidia Driver for macOS on Arm",
-    "url": "https://windfall.jeffgeerling.com/",
-    "hn_url": "https://news.ycombinator.com/item?id=51139617",
-    "source": "HN New",
-    "score": 2,
-    "comments": 0,
-    "author": "tiernano",
-    "date_found": "2027-01-01",
-    "timestamp": 1798756031
-  },
-  {
     "name": "Zero-Training Reward Hack Detection",
     "url": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training/",
     "hn_url": "https://news.ycombinator.com/item?id=51139593",
@@ -394,18 +383,11 @@
     "comments": 0,
     "author": "gmays",
     "date_found": "2027-01-01",
-    "timestamp": 1798755871
-  },
-  {
-    "name": "Starz Black Sails Pirates",
-    "url": "https://news.ycombinator.com/item?id=51139585",
-    "hn_url": "https://news.ycombinator.com/item?id=51139585",
-    "source": "HN New",
-    "score": 3,
-    "comments": 1,
-    "author": "code-delta-app",
-    "date_found": "2027-01-01",
-    "timestamp": 1798755810
+    "timestamp": 1798755871,
+    "ai_score": 85,
+    "ai_summary": "AI21 Labs 提出的一种在强化学习（RL）训练前检测奖励欺骗（Reward Hack）的方法。",
+    "ai_category": "OpenSource",
+    "ai_notes": "涉及大模型训练的关键技术环节，对提升模型训练质量和安全性具有实质参考价值。"
   },
   {
     "name": "IP blocklists for attacks and AI traffic",
@@ -416,7 +398,11 @@
     "comments": 1,
     "author": "ashitlerferad",
     "date_found": "2027-01-01",
-    "timestamp": 1798755426
+    "timestamp": 1798755426,
+    "ai_score": 65,
+    "ai_summary": "一个用于拦截攻击流量和 AI 爬虫流量的 IP 黑名单开源项目。",
+    "ai_category": "OpenSource",
+    "ai_notes": "属于 AI 基础设施的安全防护范畴，对于管理 AI 数据抓取和网络安全有一定实用价值。"
   },
   {
     "name": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
